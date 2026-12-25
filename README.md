@@ -10,6 +10,6 @@ Go to [releases](https://github.com/Pabl06/yokai-custom-medal-builder/releases),
 - OpenSCAD
 
 Special thanks to:
-[@Herrigold](https://www.thingiverse.com/thing:2509265)
-[@paulliu](https://www.thingiverse.com/thing:1615579)
-@its.solstice
+- [@Herrigold](https://www.thingiverse.com/thing:2509265)
+- [@paulliu](https://www.thingiverse.com/thing:1615579)
+- @its.solstice
